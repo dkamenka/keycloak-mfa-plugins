@@ -52,7 +52,6 @@ public class PhoneValidationRequiredAction implements RequiredActionProvider, Cr
 
 	@Override
 	public void requiredActionChallenge(RequiredActionContext context) {
-		context.getUser().addRequiredAction(PhoneNumberRequiredAction.PROVIDER_ID);
 		try {
 			UserModel user = context.getUser();
 			RealmModel realm = context.getRealm();
